@@ -1,4 +1,4 @@
-`require' is an ado that checks if a list of packages are available. If any of the ados passed to `require` are not installed the program throws an error. 
+`require` is an ado that checks if a list of packages are available. If any of the ados passed to `require` are not installed the program throws an error. 
 
 ## Usage 
 
